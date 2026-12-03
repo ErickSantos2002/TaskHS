@@ -14,6 +14,13 @@ export interface ChangelogVersion {
 // Mais recente primeiro. APP_VERSION e o selo "Versão atual" derivam de CHANGELOG[0].
 export const CHANGELOG: ChangelogVersion[] = [
   {
+    version: "2.19.0",
+    date: "2026-12-03",
+    changes: [
+      { kind: "melhoria", text: "A janela de cards atrasados e travados do Dashboard ficou mais larga, e o nome do card aparece quase inteiro em vez de cortado." },
+    ],
+  },
+  {
     version: "2.18.0",
     date: "2026-11-26",
     changes: [

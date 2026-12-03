@@ -70,7 +70,7 @@ export function AtrasadosModal({ atrasados, mostrarQuadro, onClose, titulo, desc
       onClick={onClose}
     >
       <div
-        className="w-full max-w-4xl rounded-2xl border border-border bg-background-surface shadow-2xl"
+        className="w-full max-w-6xl rounded-2xl border border-border bg-background-surface shadow-2xl"
         onClick={e => e.stopPropagation()}
       >
         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 border-b border-border px-6 py-5">
@@ -113,7 +113,7 @@ export function AtrasadosModal({ atrasados, mostrarQuadro, onClose, titulo, desc
               <tbody>
                 {visiveis.map(a => (
                   <tr key={a.card_id} className="border-t border-border/60">
-                    <td className="py-2 pr-3 text-slate-200 max-w-xs truncate" title={a.title}>{a.title}</td>
+                    <td className="py-2 pr-3 text-slate-200 max-w-xl truncate" title={a.title}>{a.title}</td>
                     {mostrarQuadro && <td className="py-2 pr-3 text-slate-400 whitespace-nowrap">{a.board_title}</td>}
                     <td className="py-2 pr-3 text-slate-400 max-w-[14rem] truncate" title={a.list_title}>{a.list_title}</td>
                     <td className="py-2 pr-3 text-slate-400 whitespace-nowrap">{formatData(a.desde)}</td>
